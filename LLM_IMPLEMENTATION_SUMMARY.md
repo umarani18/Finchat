@@ -171,7 +171,7 @@ If LLM analysis fails:
 
 ### Required in `.env`:
 ```
-GROQ_API_KEY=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
+GROQ_API_KEY=
 MFAPI_BASE_URL=https://api.mfapi.in
 MODEL_NAME=meta-llama/llama-4-maverick-17b-128e-instruct
 ```
